@@ -1,6 +1,6 @@
-# 📈 Stock Prediction System using LSTM, Fuzzy Logic, and Genetic Algorithm
+#  Stock Prediction System using LSTM, Fuzzy Logic, and Genetic Algorithm
 
-## 📌 Project Overview
+##  Project Overview
 
 The Stock Prediction System is a Soft Computing project designed to forecast stock market trends and prices by combining the strengths of three intelligent computing techniques:
 
@@ -12,7 +12,7 @@ Traditional statistical models often struggle with the nonlinear and uncertain n
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Predict future stock prices using historical market data.
 - Handle uncertainty and imprecise market conditions using Fuzzy Logic.
@@ -21,7 +21,7 @@ Traditional statistical models often struggle with the nonlinear and uncertain n
 
 ---
 
-## 🧠 Technologies Used
+##  Technologies Used
 
 ### Machine Learning & AI
 - TensorFlow
@@ -47,7 +47,7 @@ Traditional statistical models often struggle with the nonlinear and uncertain n
 
 ---
 
-# 📚 Why TensorFlow?
+#  Why TensorFlow?
 
 TensorFlow was chosen because:
 
@@ -69,7 +69,7 @@ TensorFlow was chosen because:
 
 ---
 
-# 🔄 Long Short-Term Memory (LSTM)
+#  Long Short-Term Memory (LSTM)
 
 LSTM is a specialized Recurrent Neural Network (RNN) designed to learn long-term dependencies in sequential data.
 
@@ -100,7 +100,7 @@ LSTM helps by:
 
 ---
 
-# 🔍 Fuzzy Logic Integration
+#  Fuzzy Logic Integration
 
 Financial markets contain uncertainty and ambiguity that cannot always be represented using exact mathematical values.
 
@@ -126,7 +126,7 @@ THEN Risk is High
 
 ---
 
-# 🧬 Genetic Algorithm (GA)
+#  Genetic Algorithm (GA)
 
 ## Type of GA Used
 
@@ -219,7 +219,7 @@ This eliminates the need for manual tuning and improves model accuracy.
 
 ---
 
-# 🏗️ System Architecture
+#  System Architecture
 
 1. Historical Stock Data Collection
 2. Data Preprocessing
@@ -233,7 +233,7 @@ This eliminates the need for manual tuning and improves model accuracy.
 
 ---
 
-# 🌐 Web Integration Benefits
+#  Web Integration Benefits
 
 Integrating the prediction system with a web application provides several advantages:
 
@@ -274,7 +274,7 @@ Future features can include:
 
 ---
 
-# 📊 Expected Outcomes
+#  Expected Outcomes
 
 - Improved stock price prediction accuracy.
 - Better handling of uncertainty through Fuzzy Logic.
@@ -284,7 +284,7 @@ Future features can include:
 
 ---
 
-# 🚀 Future Enhancements
+#  Future Enhancements
 
 - Transformer-based Deep Learning Models
 - Reinforcement Learning Trading Agents
@@ -296,6 +296,6 @@ Future features can include:
 
 ---
 
-# 📖 Conclusion
+#  Conclusion
 
 This project demonstrates the power of Soft Computing by combining LSTM, Fuzzy Logic, and Genetic Algorithms into a unified stock prediction framework. LSTM captures temporal patterns in stock prices, Fuzzy Logic manages uncertainty in market conditions, and Genetic Algorithms optimize model performance. The integration of these techniques results in a robust, intelligent, and scalable stock forecasting system that can be deployed through a web platform for real-world use.
